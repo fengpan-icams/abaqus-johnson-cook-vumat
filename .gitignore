@@ -1,0 +1,30 @@
+# Local working copies and solver runs
+/tmp/
+
+# Abaqus job results, restart files and session logs
+*.odb
+*.abq
+*.sim
+*.simdir/
+*.dat
+*.msg
+*.sta
+*.log
+*.console
+*.prt
+*.com
+*.lck
+*.stt
+*.mdl
+*.pac
+*.res
+*.sel
+abaqus.rpy*
+abaqus.rec*
+
+# Compiled Fortran objects, modules and libraries
+*.o
+*.obj
+*.mod
+*.so
+*.dll
