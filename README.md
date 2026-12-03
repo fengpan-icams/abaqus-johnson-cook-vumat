@@ -1,4 +1,4 @@
-# Johnson–Cook VUMAT for plane-strain cutting
+# Johnson–Cook VUMAT
 
 This Fortran user material implements Johnson–Cook plasticity and progressive damage for plane-strain solids in Abaqus/Explicit 2022. It uses the temperature supplied by Abaqus to update material strength and returns plastic work for heat generation. Each material can use a fracture energy or a failure displacement to control softening.
 
