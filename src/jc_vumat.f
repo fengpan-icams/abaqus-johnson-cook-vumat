@@ -1,3 +1,4 @@
+C     SPDX-License-Identifier: GPL-3.0-or-later
 C+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 C+    Johnson-Cook plasticity and progressive damage                   +
 C+    VUMAT for coupled plane-strain analysis in Abaqus/Explicit       +

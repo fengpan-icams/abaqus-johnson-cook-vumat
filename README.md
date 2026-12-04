@@ -31,3 +31,11 @@ The [perforated-plate benchmark](validation/README.md) contains the built-in and
 ICAMS, Ruhr-Universität Bochum
 
 Use **Cite this repository** on GitHub to copy the software citation. [Citation metadata](CITATION.cff)
+
+## License
+
+The Fortran source in `src/jc_vumat.f` is distributed without warranty under the [GNU General Public License, version 3 or later](LICENSE).
+
+This README, the material guide in `docs/`, and the input files, report and figures in `validation/` are licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](LICENSES/CC-BY-NC-SA-4.0.txt).
+
+© 2026 by Authors, ICAMS/Ruhr University Bochum, Germany
